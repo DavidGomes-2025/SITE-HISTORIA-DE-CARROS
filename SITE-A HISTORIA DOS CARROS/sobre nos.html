@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" type="text/css" href="principal.css"> 
+    <title>Showcase de carros</title>
+</head>
+<style>
+    p{
+        font-size: 18px;
+    }
+    .submit-button{
+        cursor: pointer;
+        padding: 10px;
+        border-radius: 10px;
+        margin-left: 630px;
+    }
+    .submit-button:hover{
+        background-color: rgb(49, 47, 47);
+        color: white;
+        font-weight: bold;
+    }
+</style>
+<body>
+    <header>
+        <h2 class="w3-center">História dos carros</h2>
+        <div class="menu">
+            <div class="w3-button"><a href="index.html">Home</a></div>
+            <div class="w3-button"><a href="sobre nos.html">Sobre nós</a></div>
+        </div>
+    </header>
+        <div class="w3-container">
+            <h2 class="w3-center">Sobre nós</h2>
+            <p>Nossa paixão por automóveis vai além da simples admiração por máquinas potentes — ela nasce do fascínio por histórias que atravessam gerações. Criamos este espaço para celebrar carros lendários, modelos que marcaram época, transformaram a indústria e conquistaram lugar definitivo no imaginário de entusiastas do mundo todo.
+
+                Aqui, reunimos um showcase selecionado de veículos icônicos, explorando suas curvas, seus feitos e a engenharia que os tornou eternos. Cada carro apresentado carrega consigo mais do que números e especificações: traz narrativas de inovação, ousadia e personalidade.
+                
+                Nosso compromisso é compartilhar essas histórias de forma acessível e inspiradora, oferecendo um mergulho profundo em máquinas que deixaram — e continuam deixando — sua marca nas pistas e nas ruas.
+                
+                Seja você um apaixonado por velocidade, um amante do design automotivo ou simplesmente alguém curioso sobre os clássicos que moldaram o mundo dos carros, este é o seu lugar. Bem-vindo ao nosso universo automotivo, onde cada veículo conta uma história e cada história merece ser revivida. Nossa missão é preservar e divulgar a história dos carros lendários, conectando entusiastas e curiosos através de conteúdo de qualidade. Buscamos valorizar o legado automotivo, trazendo informação confiável, curiosidades marcantes e uma experiência visual que faça cada visitante sentir a grandeza desses veículos históricos. E a nossa visão é sermos reconhecidos como uma referência digital em narrativa e showcase automotivo, tornando-se o ponto de encontro para quem deseja reviver momentos clássicos, descobrir modelos icônicos e celebrar a evolução dos automóveis ao longo das décadas.</p>
+        </div><br>
+        <button class="submit-button" id="submit-button">Clique aqui!</button>
+        <script>
+            const submitButton = document.getElementById('submit-button');
+            submitButton.addEventListener('click', function () {
+                alert('Muito obrigado pela atenção!');
+            }
+        );
+        </script>
+      <footer class="w3-center w3-text-white w3-black">
+© Todos os direitos reservados
+    </footer>  
+    </body>
+    </html>
